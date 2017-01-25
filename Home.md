@@ -1,5 +1,14 @@
 This is the draft plan for developing a revised version of the current UrbanSim pro forma and developer modules. 
 
+# Running List of Questions
+- What's our relationship to Fletcher and his PyForma work on this? Can I ask him questions and/or ask for advice on refactoring? Is PyForma something we can borrow ideas from? 
+- Who else will be involved in this project? Specifically, I could use help on:
+    - Urbansim integration/data side support (one of Conor, Sam, Eddie)
+    - Client coordination (seems like Conor)
+    - General engineering support (someone more experienced for code review, possibly Argentina team)
+- Need to consult someone on:
+    - Releases and versioning
+
 # Features
 Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estate-pro-forma-model/18) in the Discourse forum is a good starting place. Key features, in rough order of priority:
 
