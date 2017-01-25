@@ -23,6 +23,20 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 # Roadmap
 
 ## Week 1 (beginning January 30)
+#### Activities
+* Internal discussions: refactoring vs. rewriting, architectural decisions
+* Paul S. early testing
+* Get or create test data for new features (e.g. a multi-period development)
+* Contact interested clients (MAG and SEMCOG) and ask for:
+    * Desired features and prioritization
+    * Their implementation, if applicable
+    * Test data, if applicable
+
+#### Deliverables
+* Decision on extent of refactoring vs. rewriting
+* High-level architectural decisions
+* Prioritization of features
+* Revised roadmap
 
 ## Week 2 (beginning February 6)
 
@@ -33,3 +47,19 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 *Paul Sohn on vacation*
 
 ## Week 5 (beginning February 27)
+
+## Week 6 (beginning March 6)
+
+## Week 7 (beginning March 13)
+
+## Week 8 (beginning March 20)
+
+## Week 9 (beginning March 27)
+
+## Week 10 (beginning April 3)
+
+## Week 11 (beginning April 10)
+
+## Week 12 (beginning April 17)
+
+## Week 13 (beginning April 24)
