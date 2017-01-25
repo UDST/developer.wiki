@@ -22,4 +22,14 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 
 # Roadmap
 
+## Week 1 (beginning January 30)
 
+## Week 2 (beginning February 6)
+
+## Week 3 (beginning February 13)
+*Paul Sohn on vacation*
+
+## Week 4 (beginning February 20)
+*Paul Sohn on vacation*
+
+## Week 5 (beginning February 27)
