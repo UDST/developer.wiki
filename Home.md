@@ -58,7 +58,7 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 * No new features
 
 #### Deliverables
-* First release: refactored UDST repo
+* No deliverables
 
 ## Week 3 (beginning February 13)
 *Paul Sohn on vacation*
@@ -67,14 +67,40 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 *Paul Sohn on vacation*
 
 ## Week 5 (beginning February 27)
+#### Activities
+* General refactoring
+
+#### Features
+* No new features
+
+#### Deliverables
+* Release: refactored modules with no added features
 
 ## Week 6 (beginning March 6)
+#### Features
+* Multiperiod development
+* Multiperiod evaluation
 
 ## Week 7 (beginning March 13)
+#### Features
+* Multiperiod development
+* Multiperiod evaluation
+
+#### Deliverables
+* Release: Multiperiod development and evaluation
 
 ## Week 8 (beginning March 20)
+#### Features
+* Improved search over feasible project configurations
+* Uncertainty analysis
 
 ## Week 9 (beginning March 27)
+#### Features
+* Market analysis
+* Trade-off analysis
+
+#### Deliverables
+* Release
 
 ## Week 10 (beginning April 3)
 
