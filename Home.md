@@ -1,7 +1,5 @@
 This is the draft plan for developing a revised version of the current UrbanSim pro forma and developer modules. 
 
-
-
 # Features
 Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estate-pro-forma-model/18) in the Discourse forum is a good starting place. Key features, in rough order of priority:
 
