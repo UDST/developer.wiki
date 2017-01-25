@@ -32,12 +32,14 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 ## Week 1 (beginning January 30)
 #### Activities
 * Internal discussions: refactoring vs. rewriting, architectural decisions
-* Paul S. early testing
 * Get or create test data for new features (e.g. a multi-period development)
 * Contact interested clients (MAG and SEMCOG) and ask for:
     * Desired features and prioritization
     * Their implementation, if applicable
     * Test data, if applicable
+
+#### Features
+* No new features
 
 #### Deliverables
 * Decision on extent of refactoring vs. rewriting
@@ -46,6 +48,17 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 * Revised roadmap
 
 ## Week 2 (beginning February 6)
+#### Activities
+* Set up UDST repo, versioning/release scheme
+* General refactoring
+* Review test coverage and add tests as needed
+* Ensure backward compatibility
+
+#### Features
+* No new features
+
+#### Deliverables
+* First release: refactored UDST repo
 
 ## Week 3 (beginning February 13)
 *Paul Sohn on vacation*
