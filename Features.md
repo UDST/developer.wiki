@@ -3,9 +3,8 @@ Brainstorming about new features, their feasibility, possible design ideas.
 # Multi-period analysis
 
 From [Discourse](http://discussion.urbansim.com/t/real-estate-pro-forma-model/18):
-```
-Unlike the current spot pro forma, it will be multi-period in its design, enabling larger projects to be scheduled over multiple periods, and incorporating time-dependent costs and revenue expectations to be reflected in the ROI calculations, which will more appropriately reflect the risk - reward profile of large projects.
-```
+
+> Unlike the current spot pro forma, it will be multi-period in its design, enabling larger projects to be scheduled over multiple periods, and incorporating time-dependent costs and revenue expectations to be reflected in the ROI calculations, which will more appropriately reflect the risk - reward profile of large projects.
 
 There are a few separate features here:
 
