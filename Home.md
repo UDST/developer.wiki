@@ -4,10 +4,11 @@ This is the draft plan for developing a revised version of the current UrbanSim 
 - What's our relationship to Fletcher and his PyForma work on this? Can I ask him questions and/or ask for advice on refactoring? Is PyForma something we can borrow ideas from? 
 - Who else will be involved in this project? Specifically, I could use help on:
     - Urbansim integration/data side support (one of Conor, Sam, Eddie)
-    - Client coordination (seems like Conor)
-    - General engineering support (someone more experienced for code review, possibly Argentina team)
-- Need to consult someone on:
-    - Releases and versioning
+    - Client coordination (I think Conor is on this)
+    - General engineering support (for code review and help with design, possibly Argentina team)
+- Need to discuss:
+    - Releases and versioning scheme
+    - Proper setup for an open source python package
 
 # Features
 Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estate-pro-forma-model/18) in the Discourse forum is a good starting place. Key features, in rough order of priority:
@@ -26,6 +27,10 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 # Key Clients
 - We have a consulting contract with MAG (Phoenix) to complete this work.
 - SEMCOG (Detroit) is also interested in improvements to this functionality. 
+
+# Initial thoughts
+- It will be much easier to refactor and reorganize the existing code than to rewrite it. Thus, early steps will be to see whether planned features, particularly multiperiod evaluation and development, are compatible with the current functionality, now or after refactoring. 
+- Need to decide what is/is not in the scope of this initial project (what we're releasing by the end of April). 3D visualization at the site level, for instance, is probably not in this scope. 
 
 # Roadmap
 
@@ -103,9 +108,13 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 * Release
 
 ## Week 10 (beginning April 3)
+#### Features
+* Other features! (To discuss)
 
 ## Week 11 (beginning April 10)
 
 ## Week 12 (beginning April 17)
 
 ## Week 13 (beginning April 24)
+#### Deliverables
+* Final release
