@@ -1,11 +1,6 @@
 This is the draft plan for developing a revised version of the current UrbanSim pro forma and developer modules. 
 
 # Running List of Questions
-- What's our relationship to Fletcher and his PyForma work on this? Can I ask him questions and/or ask for advice on refactoring? Is PyForma something we can borrow ideas from? 
-- Who else will be involved in this project? Specifically, I could use help on:
-    - Urbansim integration/data side support (one of Conor, Sam, Eddie)
-    - Client coordination (I think Conor is on this)
-    - General engineering support (for code review and help with design, possibly Argentina team)
 - Need to discuss:
     - Releases and versioning scheme
     - Proper setup for an open source python package
@@ -28,9 +23,11 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 - We have a consulting contract with MAG (Phoenix) to complete this work.
 - SEMCOG (Detroit) is also interested in improvements to this functionality. 
 
-# Initial thoughts
+# Initial notes
 - It will be much easier to refactor and reorganize the existing code than to rewrite it. Thus, early steps will be to see whether planned features, particularly multiperiod evaluation and development, are compatible with the current functionality, now or after refactoring. 
 - Need to decide what is/is not in the scope of this initial project (what we're releasing by the end of April). 3D visualization at the site level, for instance, is probably not in this scope. 
+- No relationship with Fletcher/PyForma on this
+- Support from Conor and Martin, Eddie/Sam if needed
 
 # Roadmap
 
