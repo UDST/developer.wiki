@@ -21,7 +21,8 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 
 # Key Clients
 - We have a consulting contract with MAG (Phoenix) to complete this work.
-- SEMCOG (Detroit) is also interested in improvements to this functionality. 
+- SEMCOG (Detroit) is also interested in improvements to this functionality.
+    - Waiting on a wish list from them after call 1/26 
 
 # Initial notes
 - It will be much easier to refactor and reorganize the existing code than to rewrite it. Thus, early steps will be to see whether planned features, particularly multiperiod evaluation and development, are compatible with the current functionality, now or after refactoring. 
