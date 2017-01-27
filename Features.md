@@ -1,5 +1,10 @@
 Brainstorming about new features, their feasibility, possible design ideas.
 
+# General refactoring
+
+### Pro Forma module
+* Maintain compatibility with existing interface with the `developer` module?
+
 # Multi-period analysis
 
 From [Discourse](http://discussion.urbansim.com/t/real-estate-pro-forma-model/18):
