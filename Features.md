@@ -2,8 +2,10 @@ Brainstorming about new features, their feasibility, possible design ideas.
 
 # General refactoring
 
-### Pro Forma module
-* Maintain compatibility with existing interface with the `developer` module?
+### Backward compatibility
+* With existing `SqftProFormaConfig` inputs?  
+* With existing interface with the `developer` module? (Output table of `SqftProForma.lookup()`, often referred to as "feasibility", is input for `developer.pick()`)
+
 
 # Multi-period analysis
 
