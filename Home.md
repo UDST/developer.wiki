@@ -25,12 +25,8 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 
 1. Contact interested clients (MAG and SEMCOG) and ask for desired features, implementation, and test data (**done**)
 2. Get or create test data for new features (e.g. a multi-period development) (**probably skip this step**)
-3. Code/Data Assessment (**Tuesday**)
-    * Input data - do we need to get back into thinking about RSMeans, cost data. Currently in SqftProFormaConfig object.
-    * Pro Forma module
-    * Developer module
-    * urbansim_default model(s)
-4. Review features in detail (**Wednesday**)
+3. [Code Review of existing implementations](https://github.com/urbansim/developer/wiki/Agenda:-Code-Review-20170131) (**Tuesday**)
+4. [Review features in detail](https://github.com/urbansim/developer/wiki/Agenda:-Feature-Planning-20170201) (**Wednesday**)
 5. Complete high-level project plan (**Wednesday**)
 6. Get signoff from team, Paul (**Thursday**)
 7. Kickoff meeting with team to discuss the plan (**Friday**)
