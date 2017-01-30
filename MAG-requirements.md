@@ -30,15 +30,3 @@ Task 1 Deliverables:
 2. Price / rent model diagnostics (e.g. coefficients, functional form) along with any enhancements or cleaning conducted on the sample data to estimate these models.
 
 3. IPython notebooks with fully working examples of the new real estate model and any dependent price models.
-
-Task 2: AZ-SMART Model System Evaluation
-
-The CONSULTANT will perform an expert evaluation of the latest AZ-SMART model system. MAG will provide the CONSULTANT with documentation, model specifications, statistical diagnostics, and any other information needed to assist in the peer review. The CONSULTANT will evaluate the entire model system, from the data sourcing, data maintenance, and data preparation stage, to model specification and estimation, any and all factors and assumptions, to the process by which the model is reviewed with Member Agencies.
-
-Task 2 Deliverables:
-
-1. A peer review of the AZ-SMART model system as outlined above with an accompanying presentation delivered in the form of a meeting (in-person or virtual) with MAG at the conclusion of the peer review process.
-
-SCHEDULE
-
-It is anticipated that the project will commence on or about February 1, 2017, and be completed by June 30, 2017.
