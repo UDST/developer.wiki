@@ -1,4 +1,4 @@
-Brainstorming about new features, their feasibility, possible design ideas.
+Planning for features. Iterative document. Currently in brainstorming phase.
 
 # General refactoring
 
@@ -7,6 +7,8 @@ Brainstorming about new features, their feasibility, possible design ideas.
 * With existing interface with the `developer` module? (Output table of `SqftProForma.lookup()`, often referred to as "feasibility", is input for `developer.pick()`)
 
 We need to make a decision about backward compatibility in general; I think it is strongly preferable to make new versions of the pro forma and developer modules compatible with previous setups so as to allow old models to work in the same way. 
+
+> _Story_: UrbanSim models using the previous version of the developer and pro forma models should continue to run successfully.
 
 # Multi-period analysis
 
