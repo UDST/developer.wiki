@@ -28,14 +28,22 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 ## Week 1 (beginning January 30)
 #### Activities
 
-* Write out high-level project plan (done)
-* Write out feature stories (in progress)
-* Kickoff meeting with team to discuss the plan
-* Get or create test data for new features (e.g. a multi-period development)
-* Contact interested clients (MAG and SEMCOG) and ask for:
+1. Contact interested clients (MAG and SEMCOG) and ask for (Monday):
     * Desired features and prioritization
     * Their implementation, if applicable
     * Test data, if applicable
+2. Get or create test data for new features (e.g. a multi-period development)
+3. Code/Data Assessment
+    * Input data - do we need to get back into thinking about RSMeans, cost data. Currently in SqftProFormaConfig object.
+    * Pro Forma module
+    * Developer module
+    * urbansim_default model(s)
+4. Review features in detail (Tues/Weds)
+5. Complete high-level project plan (by Thursday)
+6. Get signoff from team, Paul (Thursday)
+7. Kickoff meeting with team to discuss the plan (Friday?)
+    * Should come with a detailed, structured plan in response to features
+    * Conor and I should have processed and discussed MAG wishlist and data by then (and SEMCOG if possible)
 
 #### Features
 * No new features
