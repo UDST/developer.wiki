@@ -29,10 +29,7 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 ## Week 1 (beginning January 30)
 #### Activities
 
-1. Contact interested clients (MAG and SEMCOG) and ask for (Monday):
-    * Desired features and prioritization
-    * Their implementation, if applicable
-    * Test data, if applicable
+1. Contact interested clients (MAG and SEMCOG) and ask for desired features, implementation, and test data (**done**)
 2. Get or create test data for new features (e.g. a multi-period development)
 3. Code/Data Assessment
     * Input data - do we need to get back into thinking about RSMeans, cost data. Currently in SqftProFormaConfig object.
