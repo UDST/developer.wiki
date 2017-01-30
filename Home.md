@@ -14,6 +14,7 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 - SEMCOG (Detroit) is also interested in improvements to this functionality. [See requirements](https://github.com/urbansim/developer/wiki/SEMCOG-requirements)
 
 # Team
+* Paul S (point person, coding)
 * Conor (client support, code review, possible coding)
 * Martin (code review, possible coding)
 
