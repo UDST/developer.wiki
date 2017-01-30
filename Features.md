@@ -8,7 +8,7 @@ Planning for features. Iterative document. Currently in brainstorming phase.
 
 We need to make a decision about backward compatibility in general; I think it is strongly preferable to make new versions of the pro forma and developer modules compatible with previous setups so as to allow old models to work in the same way. 
 
-> _Story_: UrbanSim models using the previous version of the developer and pro forma models should continue to run successfully.
+* **Story**: UrbanSim models using the previous version of the developer and pro forma models should continue to run successfully.
 
 # Multi-period analysis
 
