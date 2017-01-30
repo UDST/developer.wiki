@@ -13,6 +13,10 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 - SEMCOG (Detroit) is also interested in improvements to this functionality.
     - Waiting on a wish list from them after call 1/26 
 
+# Team
+* Conor (client support, code review, possible coding)
+* Martin (code review, possible coding)
+
 # Initial notes
 - It will be much easier to refactor and reorganize the existing code than to rewrite it. Thus, early steps will be to see whether planned features, particularly multiperiod evaluation and development, are compatible with the current functionality, now or after refactoring. 
 - Need to decide what is/is not in the scope of this initial project (what we're releasing by the end of April). 3D visualization at the site level, for instance, is probably not in this scope. 
@@ -23,7 +27,10 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 
 ## Week 1 (beginning January 30)
 #### Activities
-* Internal discussions: refactoring vs. rewriting, architectural decisions
+
+* Write out high-level project plan (done)
+* Write out feature stories (in progress)
+* Kickoff meeting with team to discuss the plan
 * Get or create test data for new features (e.g. a multi-period development)
 * Contact interested clients (MAG and SEMCOG) and ask for:
     * Desired features and prioritization
