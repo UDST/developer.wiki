@@ -17,9 +17,6 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 * Conor (client support, code review, possible coding)
 * Martin (code review, possible coding)
 
-# Initial notes
-- No relationship with Fletcher/PyForma on this
-
 # Roadmap
 
 ## Week 1 (beginning January 30)
