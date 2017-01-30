@@ -12,7 +12,6 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 # Key Clients
 - We have a consulting contract with MAG (Phoenix) to complete this work. [See requirements](https://github.com/urbansim/developer/wiki/MAG-requirements)
 - SEMCOG (Detroit) is also interested in improvements to this functionality. [See requirements](https://github.com/urbansim/developer/wiki/SEMCOG-requirements)
-    - Waiting on a wish list from them after call 1/26 
 
 # Team
 * Conor (client support, code review, possible coding)
