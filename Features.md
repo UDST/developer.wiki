@@ -1,4 +1,4 @@
-Planning for features. Iterative document. Currently in brainstorming phase.
+## This page is no longer being maintained, see https://github.com/orgs/urbansim/projects/2
 
 # General refactoring
 
