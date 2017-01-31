@@ -5,18 +5,8 @@
 * urbansim_default model(s)
 
 # Questions to answer
-* Backward compatibility
-* How to organize development? There are two existing repositories involved:
-    * `urbansim` (contains actual `SqftProForma` and `Developer` classes with methods that do the calculations)
-    * `urbansim_defaults` (contains helper functions that iterate through forms and parking configurations, and interface with registered data in Orca)
+* Backward compatibility: *No particular need for old models to be able to run identically with the new pro forma API*
+* How to organize development between 'model-side' code (e.g. `urbansim_defaults`) and core code? *I will create a repo for the core code, and a version of `urbansim_defaults` that works with the new code.*
 
-# Designing a new API
+# High level changes (our better specified wish list)
 
-## Inputs
-
-Inputs:
-- sets of costs (cost of building for different uses, heights, densities)
-
-
-
-- probably need to keep sqft as unit of feasibility analysis (because of [unit mix data issue](http://udst.github.io/urbansim/developer/index.html))
