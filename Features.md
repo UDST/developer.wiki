@@ -1,4 +1,4 @@
-## This page is no longer being maintained, see https://github.com/orgs/urbansim/projects/2
+## This page is no longer being maintained in favor of user stories in the [Github project](https://github.com/orgs/urbansim/projects/2)
 
 # General refactoring
 
