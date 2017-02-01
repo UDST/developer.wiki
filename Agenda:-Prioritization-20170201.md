@@ -14,4 +14,5 @@
 This is what we implement by end of April:
 
 * [All core rewrite stories](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+Core+Rewrite%22)
-* [Development pipeline manager](https://github.com/urbansim/developer/issues/2), related to [MAG requirement](https://github.com/urbansim/developer/issues/4)
+* [Development pipeline manager](https://github.com/urbansim/developer/issues/2), and [related requirement from MAG](https://github.com/urbansim/developer/issues/4). This is dependent on completing a [subdivision feature](https://github.com/urbansim/developer/issues/9). This takes care of feature development for our contract with MAG. 
+* 
