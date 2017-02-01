@@ -9,3 +9,8 @@
     * Estimate development time
     * Add to a planned release
 * Agree on a development/review/release process going forward
+
+# Scope
+This is what we implement by end of April:
+
+* [All core rewrite stories](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+Core+Rewrite%22)
