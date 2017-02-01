@@ -17,7 +17,7 @@
 
 * We should start at a more usable API and go from there
 * We should create two repositories: one for the core code, one as a modified version of `urbansim_defaults` that uses the new pro forma model
-* We should build the library from the bottom up, from scratch
+* We should make the API consistent with other urbansim models (regressions and LCMs)
 * We should write specific user stories to clarify exactly what we want to improve over the last version
 
 
