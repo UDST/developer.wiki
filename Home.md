@@ -1,7 +1,6 @@
 This is the draft plan for developing a revised version of the current UrbanSim pro forma and developer modules. 
 
 # Running List of Questions
-- Things to keep in mind: https://github.com/UDST/urbansim/issues/112
 - How to organize project vis-a-vis full `urbansim` and `urbansim_defaults` repositories
 - Need to discuss:
     - Releases and versioning scheme
@@ -109,3 +108,7 @@ Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estat
 ## Week 13 (beginning April 24)
 #### Deliverables
 * Final release
+
+# Other Stuff
+
+- Things to keep in mind: https://github.com/UDST/urbansim/issues/112
