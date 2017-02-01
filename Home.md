@@ -2,6 +2,7 @@ This is the draft plan for developing a revised version of the current UrbanSim 
 
 # Running List of Questions
 - How to organize project vis-a-vis full `urbansim` and `urbansim_defaults` repositories
+- How to release to UDST (how should old models start using the new proforma model?)
 - Need to discuss:
     - Releases and versioning scheme
     - Proper setup for an open source python package
