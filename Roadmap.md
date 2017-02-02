@@ -1,6 +1,42 @@
 ## Planning Phase - Week of January 30
 1. Contact interested clients (MAG and SEMCOG) and ask for desired features, implementation, and test data (**done**)
 2. [Brainstorming]() and [prioritization]() (**done**)
-3. Complete draft roadmap (that's this document) (**Wednesday**)
+3. Complete draft roadmap (that's this document) (**done**)
 6. Get signoff from team, Paul (**Thursday**)
 7. Kickoff meeting with team to discuss the plan (**Friday**)
+
+## Proposal for high-level design
+1. We should not attempt to make the developer model backward compatible
+    * Models have been written around the current API, which is not ideal
+    * We will need to discuss the best way to roll out the new version (migration help?)
+2. We should make the API consistent with other urbansim models (e.g. regression and location choice models)
+    * Those models have a nice structure and are well engineered
+    * Consistency is helpful to modeling process
+3. We will need to develop both the core models, and a modified version of `urbansim_defaults` to use the new models
+
+## Out of scope for April timeline
+* "Detailed" pro forma (deeper site-level analysis)
+* 3D visualization
+* Block and zone model versions
+
+## Release Schedule
+Issues are tagged with [milestones](https://github.com/urbansim/developer/milestones) to organize releases.
+
+### v0.1.0: Rewrite core functionality
+* Deadline: March 10
+* This release should bring the pro forma/developer model back up to existing functionality (but it will not be backwards compatible)
+* [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.0)
+
+### v0.2.0: Development pipeline
+* Deadline: March 24
+* This release includes features related to a development pipeline, phased development, and subdivision of large parcels. 
+* [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.2.0)
+
+### v0.3.0: Core improvements to pro forma model
+* Deadline: April 7
+* Includes monte carlo simulation, cash flow implementation, and improved search over feasible configurations.
+* [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.3.0)
+
+### v0.4.0: Implement remaining features
+* Deadline: April 21
+* [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.4.0)
