@@ -15,7 +15,9 @@ This is the draft plan for developing a revised version of the current UrbanSim 
 - Latest in UAL
 
 # Features
-Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estate-pro-forma-model/18) in the Discourse forum is a good starting place. See the Features page for more discussion.
+See issues, which are derived from:
+* Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estate-pro-forma-model/18) in the Discourse forum
+* Client requirements (see below)
 
 # Key Clients
 - We have a consulting contract with MAG (Phoenix) to complete this work. [See requirements](https://github.com/urbansim/developer/wiki/Clients:-MAG)
