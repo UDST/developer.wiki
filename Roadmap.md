@@ -39,4 +39,5 @@ Issues are tagged with [milestones](https://github.com/urbansim/developer/milest
 
 ### v0.4.0: Implement remaining features
 * Deadline: April 21
+* Includes tradeoff analysis and market analysis
 * [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.4.0)
