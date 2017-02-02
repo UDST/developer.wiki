@@ -22,10 +22,20 @@
 ## Release Schedule
 Issues are tagged with [milestones](https://github.com/urbansim/developer/milestones) to organize releases.
 
-### v0.1.0: Rewrite core functionality
-* Deadline: March 10
-* This release should bring the pro forma/developer model back up to existing functionality (but it will not be backwards compatible)
+### v0.1.0: Set up new API
+* Deadline: February 10
+* Specify new API for pro forma and developer models
 * [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.0)
+
+### v0.1.1: Rewrite core pro forma engine
+* Deadline: February 24
+* New implementation of core pro forma engine
+* [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.1)
+
+### v0.1.2: Rewrite core pro forma engine
+* Deadline: March 10
+* Restore existing functionality in new implementation
+* [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.2)
 
 ### v0.2.0: Development pipeline
 * Deadline: March 24
