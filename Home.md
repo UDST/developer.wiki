@@ -15,7 +15,7 @@ This is the draft plan for developing a revised version of the current UrbanSim 
 - Latest in UAL
 
 # Features
-See issues, which are derived from:
+See [issues](https://github.com/urbansim/developer/issues), which are derived from:
 * Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estate-pro-forma-model/18) in the Discourse forum
 * Client requirements (see below)
 
