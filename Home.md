@@ -7,6 +7,13 @@ This is the draft plan for developing a revised version of the current UrbanSim 
     - Releases and versioning scheme
     - Proper setup for an open source python package
 
+# Models to test against/consider functionality
+- San Fran urbansim (simplest)
+- MTC
+- MAG
+- SEMCOG
+- Latest in UAL
+
 # Features
 Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estate-pro-forma-model/18) in the Discourse forum is a good starting place. See the Features page for more discussion.
 
