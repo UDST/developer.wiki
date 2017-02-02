@@ -31,8 +31,4 @@ Out of scope:
 * 3D visualization
 * Block and zone model versions
 
-# Development Time Estimates
-
-See issues.
-
-# Release Schedule
+# See release schedule in [issues](https://github.com/urbansim/developer/issues)
