@@ -47,3 +47,8 @@ Issues are tagged with [milestones](https://github.com/urbansim/developer/milest
     * As a major change to `urbansim` (breaking backward compatibility)
     * As a separate, stand-alone package
     * Something else? (New version of urbansim? Branch?)
+* Clarification on features
+    * [Market analysis](https://github.com/urbansim/developer/issues/15)
+    * [Cash flow](https://github.com/urbansim/developer/issues/1)
+    * [Improved search over configurations](https://github.com/urbansim/developer/issues/13)
+***
