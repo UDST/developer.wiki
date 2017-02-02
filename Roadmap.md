@@ -32,7 +32,7 @@ Issues are tagged with [milestones](https://github.com/urbansim/developer/milest
 * New implementation of core pro forma engine
 * [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.1)
 
-### v0.1.2: Rewrite core pro forma engine
+### v0.1.2: New implementation of existing features complete
 * Deadline: March 10
 * Restore existing functionality in new implementation
 * [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.2)
