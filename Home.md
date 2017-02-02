@@ -10,8 +10,9 @@ This is the draft plan for developing a revised version of the current UrbanSim 
     - Proper setup for an open source python package
 
 # Models to test against/consider functionality
-- San Fran urbansim (simplest)
-- MTC
+- SANDAG (open data)
+- San Fran urbansim (simplest, probably out of date)
+- MTC (test custom features)
 - MAG
 - SEMCOG
 - Latest in UAL
