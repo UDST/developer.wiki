@@ -12,7 +12,7 @@
 2. We should make the API consistent with other urbansim models (e.g. regression and location choice models)
     * Those models have a nice structure and are well engineered
     * Consistency is helpful to modeling process
-3. We will need to develop both the core models, and a modified version of `urbansim_defaults` to use the new models
+3. We will need to build out an `urbansim_parcel` repo as an updated version of `urbansim_defaults` using the new developer model
 
 ## Out of scope for April timeline
 * "Detailed" pro forma (deeper site-level analysis)
