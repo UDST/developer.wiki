@@ -51,4 +51,3 @@ Issues are tagged with [milestones](https://github.com/urbansim/developer/milest
     * [Market analysis](https://github.com/urbansim/developer/issues/15)
     * [Cash flow](https://github.com/urbansim/developer/issues/1)
     * [Improved search over configurations](https://github.com/urbansim/developer/issues/13)
-***
