@@ -13,6 +13,7 @@ What is the AZ smart part of the contract? Who's working on that and when?
 * Key features include the development pipeline (as requested), also other improvements
 * Will release publicly in phases (*is this true?*)
 * What's your preferred method for regular communication around new releases?
+* Plan to be wrapped up by end of April
 
 # Questions to ask
 * In their [request](https://github.com/urbansim/developer/issues/4) for pipeline feature, what kinds of controls would be most useful?
