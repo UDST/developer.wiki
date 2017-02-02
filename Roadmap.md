@@ -41,3 +41,9 @@ Issues are tagged with [milestones](https://github.com/urbansim/developer/milest
 * Deadline: April 21
 * Includes tradeoff analysis and market analysis
 * [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.4.0)
+
+## Questions for Paul
+* Best way to roll out new pro forma model:
+    * As a major change to `urbansim` (breaking backward compatibility)
+    * As a separate, stand-alone package
+    * Something else? (New version of urbansim? Branch?)
