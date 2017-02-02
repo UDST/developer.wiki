@@ -3,7 +3,7 @@
 2. [Brainstorming]() and [prioritization]() (**done**)
 3. Complete draft roadmap (that's this document) (**done**)
 6. Get signoff from team, Paul (**Thursday**)
-7. Kickoff meeting with team to discuss the plan (**Friday**)
+7. Kickoff meeting with MAG to discuss the plan (**Friday**)
 
 ## Proposal for high-level design
 1. We should not attempt to make the developer model backward compatible
