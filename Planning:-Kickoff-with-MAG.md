@@ -1,3 +1,6 @@
+# Questions for MAG
+What do they mean by price/rent models?
+
 # Question for Conor
 
 What is the AZ smart part of the contract? Who's working on that and when?
