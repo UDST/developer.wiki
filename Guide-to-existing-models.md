@@ -13,4 +13,10 @@ The easiest way to run a full parcel urbansim model is to clone the [sanfran_urb
 * To get use out of an urbansim model, you would typically want to estimate coefficients using the steps in `Estimation.ipynb`, then run a simulation using those settings, using steps in `Simulation.ipynb`. 
 * The Orca steps in the [simulation notebook](https://github.com/UDST/sanfran_urbansim/blob/master/Simulation.ipynb) that you want to pay attention to are "feasibility", "residential_developer", and "nonresidential_developer".
 * These steps are defined in [`models.py`](https://github.com/UDST/sanfran_urbansim/blob/master/models.py), which calls functions in [`utils.py`](https://github.com/UDST/sanfran_urbansim/blob/master/utils.py). 
-* The [`run_feasibility`](https://github.com/UDST/sanfran_urbansim/blob/master/utils.py#L239) function is the interface to the core SqftProForma code, and [`run_developer`](https://github.com/UDST/sanfran_urbansim/blob/master/utils.py#L288) is similarly the interface to the Developer model. 
+* The [`run_feasibility`](https://github.com/UDST/sanfran_urbansim/blob/master/utils.py#L239) function is the interface to the core SqftProForma code, and returns a dataframe that is fed into [`run_developer`](https://github.com/UDST/sanfran_urbansim/blob/master/utils.py#L288), which is similarly the interface to the Developer model. 
+
+## Exploring the code
+
+I recommend following the full workflow above step-by-step in one of two ways:
+* Create a new jupyter notebook, run all of the steps from `Simulation.ipynb` until `feasibility`, then copy code from the core `SqftProForma` and `Developer` models. I can send my notebooks for this. 
+* Copy the code from the simulation notebook into a Python script, then set a breakpoint on the `feasibility` step and step through using the PyCharm debugger (which allows you to view DataFrames). 
