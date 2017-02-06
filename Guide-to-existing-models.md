@@ -10,7 +10,7 @@ The easiest way to run a full parcel urbansim model is to clone the [sanfran_urb
 
 ## Workflow
 
-* To get use out of an urbansim model, you would typically want to estimate coefficients using the steps in `Estimation.ipynb`, then run a simulation using those settings, using steps in `Simulation.ipynb`. 
+* To get use out of an urbansim model, you would typically want to estimate coefficients using the steps in [`Estimation.ipynb`](https://github.com/UDST/sanfran_urbansim/blob/master/Estimation.ipynb), then run a simulation using those settings, using steps in [`Simulation.ipynb`](https://github.com/UDST/sanfran_urbansim/blob/master/Simulation.ipynb). 
 * The Orca steps in the [simulation notebook](https://github.com/UDST/sanfran_urbansim/blob/master/Simulation.ipynb) that you want to pay attention to are "feasibility", "residential_developer", and "nonresidential_developer".
 * These steps are defined in [`models.py`](https://github.com/UDST/sanfran_urbansim/blob/master/models.py), which calls functions in [`utils.py`](https://github.com/UDST/sanfran_urbansim/blob/master/utils.py). 
 * The [`run_feasibility`](https://github.com/UDST/sanfran_urbansim/blob/master/utils.py#L239) function is the interface to the core SqftProForma code, and returns a dataframe that is fed into [`run_developer`](https://github.com/UDST/sanfran_urbansim/blob/master/utils.py#L288), which is similarly the interface to the Developer model. 
