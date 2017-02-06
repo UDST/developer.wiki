@@ -1,7 +1,7 @@
 # Background Reading
 
-* [Official Documentation](http://udst.github.io/urbansim/developer/index.html)
-* [Adventures in CRE](https://www.adventuresincre.com/)
+* [Official Documentation](http://udst.github.io/urbansim/developer/index.html): definitely read through this in detail. It'll tell you exactly what the models do.
+* [Adventures in CRE](https://www.adventuresincre.com/): skim some of the materials here. Helpful to check out some of the spreadsheets to see how pro forma analysis is typically done. 
 * Other resources on #proforma Slack channel
 
 # Code exploration
