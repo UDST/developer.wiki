@@ -25,6 +25,8 @@ I recommend following the full workflow above step-by-step in one of two ways:
 
 ## Latest changes
 
-Now review the changes we just made to the Pro Forma module ([PR here](https://github.com/urbansim/developer/pull/23)). 
+Now check out recent changes:
 
-I am also currently working on a revised interface to the pro forma module; see [`models.py`](https://github.com/urbansim/urbansim_parcels/blob/developer/urbansim_parcels/models.py#L138-L145) and [`utils.py`](https://github.com/urbansim/urbansim_parcels/blob/developer/urbansim_parcels/utils.py#L601-L720)
+* Major updates to how configurations are handled in the Pro Forma module ([PR here](https://github.com/urbansim/developer/pull/23)). 
+* Changes to the `urbansim_parcel` model ([PR here](https://github.com/urbansim/urbansim_parcels/pull/1), pay more attention to the second part that has to do with pro forma)
+* More updates to the pro forma model, based on the above bullet ([PR](https://github.com/urbansim/developer/pull/24))
