@@ -8,6 +8,8 @@
 
 The easiest way to run a full parcel urbansim model is to clone the [sanfran_urbansim](https://github.com/UDST/sanfran_urbansim) repository, since it includes all of the data in the repo. This is a simplified, working-out-of-the-box implementation of an Urbansim parcel model. It may be a little outdated at this point, but is an easy way to get up and running. 
 
+To avoid some annoying errors, make sure you `pip install orca` and make sure you're on numpy >1.8 and <1.12
+
 ## Workflow
 
 * To get use out of an urbansim model, you would typically want to estimate coefficients using the steps in [`Estimation.ipynb`](https://github.com/UDST/sanfran_urbansim/blob/master/Estimation.ipynb), then run a simulation using those settings, using steps in [`Simulation.ipynb`](https://github.com/UDST/sanfran_urbansim/blob/master/Simulation.ipynb). 
@@ -20,3 +22,9 @@ The easiest way to run a full parcel urbansim model is to clone the [sanfran_urb
 I recommend following the full workflow above step-by-step in one of two ways:
 * Create a new jupyter notebook, run all of the steps from `Simulation.ipynb` until `feasibility`, then copy code from the core `SqftProForma` and `Developer` models. I can send my notebooks for this. 
 * Copy the code from the simulation notebook into a Python script, then set a breakpoint on the `feasibility` step and step through using the PyCharm debugger (which allows you to view DataFrames). 
+
+## Latest changes
+
+Now review the changes we just made to the Pro Forma module ([PR here](https://github.com/urbansim/developer/pull/23)). 
+
+I am also currently working on a revised interface to the pro forma module; see [`models.py`](https://github.com/urbansim/urbansim_parcels/blob/developer/urbansim_parcels/models.py#L138-L145) and [`utils.py`](https://github.com/urbansim/urbansim_parcels/blob/developer/urbansim_parcels/utils.py#L601-L720)
