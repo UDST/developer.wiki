@@ -30,3 +30,11 @@ Now check out recent changes:
 * Major updates to how configurations are handled in the Pro Forma module ([PR here](https://github.com/urbansim/developer/pull/23)). 
 * Changes to the `urbansim_parcel` model ([PR here](https://github.com/urbansim/urbansim_parcels/pull/1), pay more attention to the second part that has to do with pro forma)
 * More updates to the pro forma model, based on the above bullet ([PR](https://github.com/urbansim/developer/pull/24))
+
+## Agenda for February 10
+
+* Intro, initial questions
+* Review of roadmap
+* Review of GitHub project/issue workflow
+* Review of issues
+* Questions?
