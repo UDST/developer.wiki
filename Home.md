@@ -1,6 +1,7 @@
 This is the draft plan for developing a revised version of the current UrbanSim pro forma and developer modules.
 
-# [Roadmap](https://github.com/urbansim/developer/wiki/roadmap) and [project](https://github.com/orgs/urbansim/projects/2)
+# [Roadmap](https://github.com/urbansim/developer/wiki/roadmap)
+Also see [projects](https://github.com/orgs/urbansim/projects)
 
 # Running List of Questions
 - How to release to UDST (how should old models start using the new proforma model?)
