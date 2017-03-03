@@ -28,7 +28,7 @@ Issues are tagged with [milestones](https://github.com/urbansim/developer/milest
 * [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.0)
 
 ### v0.1.1: Rewrite core pro forma engine
-* Deadline: February 24
+* Deadline: March 10 (delayed from February 24)
 * New implementation of core pro forma engine
 * [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.1)
 
