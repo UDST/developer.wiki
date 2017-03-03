@@ -22,7 +22,7 @@
 ## Release Schedule
 Issues are tagged with [milestones](https://github.com/urbansim/developer/milestones) to organize releases.
 
-### v0.1.0: Set up new API
+### v0.1.0: Set up new API (*Complete*)
 * Deadline: February 10
 * Specify new API for pro forma and developer models
 * [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.0)
