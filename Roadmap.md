@@ -19,45 +19,37 @@
 * 3D visualization
 * Block and zone model versions
 
-## Release Schedule
+## Development Schedule
 Issues are tagged with [milestones](https://github.com/urbansim/developer/milestones) to organize releases.
 
-### v0.1.0: Set up new API (*Complete*)
+### Set up new API (*Complete*)
 * Deadline: February 10
 * Specify new API for pro forma and developer models
-* [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.0)
+* [Issues (update link)](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.0)
 
-### v0.1.1: Rewrite core pro forma engine
-* Deadline: March 10 (delayed from February 24)
-* New implementation of core pro forma engine
-* [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.1)
-
-### v0.1.2: New implementation of existing features complete
+### New implementation of existing features complete
 * Deadline: March 10
 * Restore existing functionality in new implementation
-* [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.2)
+* [Issues (update link)](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.2)
 
-### v0.2.0: Development pipeline
-* Deadline: March 24
+### Development pipeline
+* Deadline: April 7
 * This release includes features related to a development pipeline, phased development, and subdivision of large parcels. 
-* [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.2.0)
+* [Issues (update link)](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.2.0)
 
-### v0.3.0: Core improvements to pro forma model
+### Core improvements to pro forma model
 * Deadline: April 7
 * Includes monte carlo simulation, cash flow implementation, and improved search over feasible configurations.
-* [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.3.0)
+* [Issues (update link)](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.3.0)
 
-### v0.4.0: Implement remaining features
+### First UDST release
+* *Deadline: April 7*
+
+### Implement remaining features
 * Deadline: April 21
 * Includes tradeoff analysis and market analysis
 * [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.4.0)
 
-## Questions for Paul
-* Best way to roll out new pro forma model:
-    * As a major change to `urbansim` (breaking backward compatibility)
-    * As a separate, stand-alone package
-    * Something else? (New version of urbansim? Branch?)
-* Clarification on features
-    * [Market analysis](https://github.com/urbansim/developer/issues/15)
-    * [Cash flow](https://github.com/urbansim/developer/issues/1)
-    * [Improved search over configurations](https://github.com/urbansim/developer/issues/13)
+## Some strategic decisions:
+* Ok to break backward compatibility with `urbansim` (breaking backward compatibility)
+* Develop as a separate, stand-alone package
