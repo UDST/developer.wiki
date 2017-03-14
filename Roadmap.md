@@ -25,22 +25,22 @@ Issues are tagged with [milestones](https://github.com/urbansim/developer/milest
 ### Set up new API (*Complete*)
 * Deadline: February 10
 * Specify new API for pro forma and developer models
-* [Issues (update link)](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.0)
+* [Issues](https://github.com/urbansim/developer/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3A%22Project%3A%20New%20Interface%22%20)
 
 ### New implementation of existing features complete
 * Deadline: March 10
 * Restore existing functionality in new implementation
-* [Issues (update link)](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.1.2)
+* [Issues](https://github.com/urbansim/developer/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3A%22Project%3A%20Existing%20Features%22%20)
 
 ### Development pipeline
 * Deadline: April 7
 * This release includes features related to a development pipeline, phased development, and subdivision of large parcels. 
-* [Issues (update link)](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.2.0)
+* [Issues](https://github.com/urbansim/developer/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3A%22Project%3A%20Development%20Pipeline%22%20)
 
 ### Core improvements to pro forma model
 * Deadline: April 7
 * Includes monte carlo simulation, cash flow implementation, and improved search over feasible configurations.
-* [Issues (update link)](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.3.0)
+* [Issues](https://github.com/urbansim/developer/issues?q=is%3Aissue+label%3A%22Project%3A+Core+Pro+Forma%22)
 
 ### First UDST release
 * *Deadline: April 7*
