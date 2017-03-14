@@ -5,19 +5,12 @@
 6. Get signoff from team, Paul (**Thursday**)
 7. Kickoff meeting with MAG to discuss the plan (**Friday**)
 
-## Proposal for high-level design
-1. We should not attempt to make the developer model backward compatible
-    * Models have been written around the current API, which is not ideal
-    * We will need to discuss the best way to roll out the new version (migration help?)
-2. We should make the API consistent with other urbansim models (e.g. regression and location choice models)
-    * Those models have a nice structure and are well engineered
-    * Consistency is helpful to modeling process
-3. We will need to build out an `urbansim_parcel` repo as an updated version of `urbansim_defaults` using the new developer model
+## Design Decisions
+1. New developer model will not be backward compatible with old urbansim implementations
+2. API should be as consistent as possible with other urbansim statistical models (e.g. regression and location choice models)
+3. `urbansim_parcel` will serve as an updated version of `urbansim_defaults` using the new developer model
 
-## Out of scope for April timeline
-* "Detailed" pro forma (deeper site-level analysis)
-* 3D visualization
-* Block and zone model versions
+## Major specification proposals
 
 ## Development Schedule
 Issues are tagged with [milestones](https://github.com/urbansim/developer/milestones) to organize releases.
@@ -50,6 +43,7 @@ Issues are tagged with [milestones](https://github.com/urbansim/developer/milest
 * Includes tradeoff analysis and market analysis
 * [Issues](https://github.com/urbansim/developer/issues?q=is%3Aopen+is%3Aissue+milestone%3Av0.4.0)
 
-## Some strategic decisions:
-* Ok to break backward compatibility with `urbansim` (breaking backward compatibility)
-* Develop as a separate, stand-alone package
+## Out of scope for April timeline
+* "Detailed" pro forma (deeper site-level analysis)
+* 3D visualization
+* Block and zone model versions
