@@ -58,7 +58,7 @@ Here are all of the tables involved:
 
 #### 1.1: Project Creator
 A new `ProjectCreator` model takes in the parcel table and pipeline (empty in year 1), and generates development projects and development sites. 
-* Inputs: `parcels`, `pipelines`, configs
+* Inputs: `parcels`, `pipeline`, configs
 * Outputs: `development_projects`, `development_sites`, `project_feasibility`
 
 The project creator performs these steps:
