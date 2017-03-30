@@ -35,7 +35,7 @@ Data to collect each year includes:
 
 These calculations could all be housed within a market research model class, accessed through an Orca step right before feasibility calculations in each year. Specific calculations could include:
 
-* Absorption
+* [Absorption](https://github.com/urbansim/developer/wiki/Market-research-model:-Absorption)
 * Absorption trend
 * Neighborhood price trends
 * Land residual
