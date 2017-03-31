@@ -96,3 +96,7 @@ A general timeline should be:
     * Picks buildings based on new rules
   * Pipeline
     * Tag year new buildings were built
+
+## Development Proposal
+
+* Build working "frame" of market research workflow, then work in individual models as we more fully sketch out their functionalities, starting with absorption. 
