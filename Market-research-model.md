@@ -79,22 +79,20 @@ This needs to be adjusted to get closer to the assumption that, development caps
 
 A general timeline should be:
 
-* Year X
+* Simulation year 2020
   * Transition, hedonic models, LCMs
-  * *Data collection*: vacancy, prices for all buildings, tag as year X
+  * *Data collection*: vacancy, prices for all buildings, tag as year 2020
   * *Market research*
-    * Calculate absorption for new buildings from year X-1
-    * Tag parcels as being in a "hot" neighborhood based on change between year X-1 and X
-    * Etc.
+    * Calculate absorption for buildings built in 2019
+    * Calculate absorption trends between 2016 and 2019
+    * Calculate "hot" neighborhood trends based on development activity between 2017 and 2019
+    * Calculate price trends between 2017 and 2020
+    * Determine which buildings are candidates for feasibility analysis (send to pro forma)
+    * Send model results to pro forma
   * Pro forma
+    * Only runs on candidates
+    * Takes into account market research model results
   * Developer
-  * *Data collection*: new buildings tagged as built in year X
-* Year X+1
-  * Transition, hedonic models, LCMs
-  * (Data collection: vacancy, prices for all buildings, tag as year X+1)
-  * (Market research: calculate absorption for new buildings from year X)
-  * (Market research: tag parcels as being in a "hot" neighborhood based on change between year X and X+1)
-  * (Market research: etc)
-  * Pro forma
-  * Developer
-  * (Data collection: new buildings tagged as built in year X+1)
+    * Picks buildings based on new rules
+  * Pipeline
+    * Tag year new buildings were built
