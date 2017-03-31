@@ -10,11 +10,8 @@ A market research workflow would involve one or more steps in an UrbanSim simula
 
 Which buildings get built in each simulation year is currently determined by two models:
 
-* The *Pro Forma* step calculates profitability for parcels. The primary endogenous inputs are 1) the current rents of the parcels, and 2) the typical rents for each use for each parcel. This does not currently use information about housing supply other than indirectly through prices.
-* The developer step selects parcels for development. The way this currently works is:
-    * Parcels are assigned a development probability based on results from pro forma
-    * A target number of units to build is assigned. This is either an input, or calculated using the number of existing agents, number of existing units, and a target vacancy.
-    * Enough buildings are built to match that unit target.
+* The pro forma step calculates profitability for all parcels in the region. The primary endogenous inputs are 1) the current rents of the parcels, and 2) the typical rents for each use for each parcel. This does not currently use information about housing supply other than indirectly through prices.
+* The developer step selects parcels for development. Parcels are assigned a development probability based on results from pro forma. A target number of units to build is assigned. This is either an input, or calculated using the number of existing agents, number of existing units, and a target vacancy. Finally, enough buildings are built to match that unit target.
 
 ## Problems with the current situation
 
@@ -23,13 +20,26 @@ Which buildings get built in each simulation year is currently determined by two
 
 ## Basic mechanics
 
+This model workflow is called a *workflow* because it involves several different steps at different points in the simulation. 
+
 ### Data collection
 
 We have to record information at certain time steps in the model to perform later market research calculations. This might include, for instance, information about vacancy or prices at the building scale at a point in time. We can save these as Orca columns to be used in later steps.
 
-Data to collect each year includes:
-* Amount of used vs. vacant space, for each building, for each use, after location choices
-* Prices for each building, for each use, after hedonic regression
+For example:
+* For each building in the buildings table (to calculate after hedonic regression):
+  * Residential price per square foot (this and each column below tagged with the simulation year)
+  * Office price per square foot
+  * Industrial price per square foot
+  * Retail price per square foot
+
+* For each building in the buildings table (to calculate after location choice models):
+  * Used residential space (this and each column below tagged with the simulation year)
+  * Total residential space
+  * Used non-residential space
+  * Total non-residential space
+
+These are simple, and prices are already calculated, but not saved with each simulation year. Saving these results in this way allows us to calculate trends later.
 
 ### Market research calculations
 
