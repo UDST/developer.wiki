@@ -53,7 +53,7 @@ These are the core models, and could all be housed within a market research mode
 
 Each of these needs to be further specified.
 
-## Model output #1: Filter input into feasibility
+### Model output #1: Filter input into feasibility
 
 One advantage of using a preliminary market research model is that we can smartly filter out parcels from the feasibility step that have little to no chance of seeing new development. This part of the model should return a reduced table of development projects: only those that have a reasonable chance of getting developed.
 
