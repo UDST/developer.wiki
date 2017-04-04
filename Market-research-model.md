@@ -20,7 +20,7 @@ Which buildings get built in each simulation year is currently determined by two
 
 ## Basic mechanics
 
-This model workflow is called a *workflow* because it involves several different steps at different points in the simulation. 
+This model workflow is called a *workflow* because it involves several different steps at different points in the simulation.
 
 ### Data collection
 
@@ -57,7 +57,7 @@ Each of these needs to be further specified.
 
 One advantage of using a preliminary market research model is that we can smartly filter out parcels from the feasibility step that have little to no chance of seeing new development. This part of the model should return a reduced table of development projects: only those that have a reasonable chance of getting developed.
 
-This output needs to be carefully designed for each market research model. 
+This output needs to be carefully designed for each market research model.
 
 ### Model output #2: Factor into feasibility calculations
 
@@ -73,9 +73,9 @@ The number of developments that get built are determined in the developer model.
 * If the number of target units is greater than the number of profitable buildings, build everything
 * If the number of target units is > 0 and < the number of profitable buildings, select buildings by probability (based on profitability)
 
-This needs to be adjusted to get closer to the assumption that, development caps notwithstanding, profitable buildings will get developed. 
+This needs to be adjusted to get closer to the assumption that, development caps notwithstanding, profitable buildings will get developed.
 
-## Data collection and calculation timeline
+### Data collection and calculation timeline
 
 A general timeline should be:
 
@@ -97,6 +97,20 @@ A general timeline should be:
   * Pipeline
     * Tag year new buildings were built
 
-## Development Proposal
+## Detailed mechanics
 
-* Build working "frame" of market research workflow, then work in individual models as we more fully sketch out their functionalities, starting with absorption. 
+There are a few categories of code required:
+
+In `urbansim_parcels`:
+
+* Model steps (in `models.py`) as the simple call to get data tables and run a models
+* Model functions (in `utils.py`) as the interface to core model code. Takes in data tables and calls specific methods to make specific calculations, then update tables in Orca. Probably requires several functions, and potentially use one as a wrapper for the whole process.
+
+In `developer`:
+
+* New module (`research.py`) to hold new model classes
+* Model classes for all types of market research. E.g. `RegionalAbsorptionModel`, `NeighborhoodAbsorptionModel`, `LandResidualModel`, `HotMarketModel`, etc. These should have similar interfaces, perhaps using an abstract base class to enforce standard methods as we may be able to add many models here (maybe something simpler is better though). Some methods we will need:
+  * `filter()`: Some method for returning which parcels/sites should be filtered in/out of feasibility process. Could be a binary outcome, but probably better to return some kind of probability. Probably by form as a parameter.
+  * `results()`: Some method for returning actual results which pro forma model can use for analysis. Could take the form of registering columns, or return the columns, or something else. Probably by form, if the above method is.
+* Model class/function for iterating through market research models and resolving differences in results:
+  * Take in all `filter()` results, and return a final table of parcels to send to pro forma model
