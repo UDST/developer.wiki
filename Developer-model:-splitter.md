@@ -51,5 +51,8 @@ I think we should start with:
 * Splitting behavior is: even splits by predefined sizes
 * Size should be the same as the median parcel size for the region
 
+# Future desired features
+* Lookup table by zone_id or other geographic identifier that defines splitting rules inside those zones
+
 # Complicating factors
 * Modelers probably want to be able to control use as well as size of development sites; therefore we should consider further how zoning should be updated along with the splitting process. Unfortunately, this may have to be a more or less custom approach for each region. We can set up examples for SF and SD.
