@@ -96,21 +96,3 @@ A general timeline should be:
     * Picks buildings based on new rules
   * Pipeline
     * Tag year new buildings were built
-
-## Detailed mechanics
-
-There are a few categories of code required:
-
-In `urbansim_parcels`:
-
-* Model steps (in `models.py`) as the simple call to get data tables and run a models
-* Model functions (in `utils.py`) as the interface to core model code. Takes in data tables and calls specific methods to make specific calculations, then update tables in Orca. Probably requires several functions, and potentially use one as a wrapper for the whole process.
-
-In `developer`:
-
-* New module (`research.py`) to hold new model classes
-* Model classes for all types of market research. E.g. `RegionalAbsorptionModel`, `NeighborhoodAbsorptionModel`, `LandResidualModel`, `HotMarketModel`, etc. These should have similar interfaces, perhaps using an abstract base class to enforce standard methods as we may be able to add many models here (maybe something simpler is better though). Some methods we will need:
-  * `filter()`: Some method for returning which parcels/sites should be filtered in/out of feasibility process. Could be a binary outcome, but probably better to return some kind of probability. Probably by form as a parameter.
-  * `results()`: Some method for returning actual results which pro forma model can use for analysis. Could take the form of registering columns, or return the columns, or something else. Probably by form, if the above method is.
-* Model class/function for iterating through market research models and resolving differences in results:
-  * Take in all `filter()` results, and return a final table of parcels to send to pro forma model
