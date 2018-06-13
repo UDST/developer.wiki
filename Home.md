@@ -1,10 +1,6 @@
 This is the draft plan for developing a revised version of the current UrbanSim pro forma and developer modules.
 
 # [Roadmap](https://github.com/urbansim/developer/wiki/roadmap)
-Also see [projects](https://github.com/orgs/urbansim/projects)
-
-# Running List of Questions
-- How to release to UDST (how should old models start using the new proforma model?)
 
 # Models to test against/consider functionality
 - SANDAG (open data)
@@ -16,17 +12,12 @@ Also see [projects](https://github.com/orgs/urbansim/projects)
 
 # Features
 See [issues](https://github.com/urbansim/developer/issues), which are derived from:
-* Paul's [writeup of desired features](http://discussion.urbansim.com/t/real-estate-pro-forma-model/18) in the Discourse forum
+* [writeup of desired features](http://discussion.urbansim.com/t/real-estate-pro-forma-model/18) in the Discourse forum
 * Client requirements (see below)
 
 # Key Clients
-- We have a consulting contract with MAG (Phoenix) to complete this work. [See requirements](https://github.com/urbansim/developer/wiki/Clients:-MAG)
-- SEMCOG (Detroit) is also interested in improvements to this functionality. [See requirements](https://github.com/urbansim/developer/wiki/Clients:-SEMCOG)
-
-# Team
-* Paul S (point person, coding)
-* Conor (client support, code review, possible coding)
-* Martin (code review, possible coding)
+- MAG (Phoenix) [See requirements](https://github.com/urbansim/developer/wiki/Clients:-MAG)
+- SEMCOG (Detroit) [See requirements](https://github.com/urbansim/developer/wiki/Clients:-SEMCOG)
 
 # Other Stuff
 
