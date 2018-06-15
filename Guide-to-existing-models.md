@@ -2,7 +2,6 @@
 
 * [Official Documentation](http://udst.github.io/urbansim/developer/index.html): definitely read through this in detail. It'll tell you exactly what the models do.
 * [Adventures in CRE](https://www.adventuresincre.com/): skim some of the materials here. Helpful to check out some of the spreadsheets to see how pro forma analysis is typically done. 
-* Other resources on #proforma Slack channel
 
 # Code exploration
 
@@ -30,11 +29,3 @@ Now check out recent changes:
 * Major updates to how configurations are handled in the Pro Forma module ([PR here](https://github.com/urbansim/developer/pull/23)). 
 * Changes to the `urbansim_parcel` model ([PR here](https://github.com/urbansim/urbansim_parcels/pull/1), pay more attention to the second part that has to do with pro forma)
 * More updates to the pro forma model, based on the above bullet ([PR](https://github.com/urbansim/developer/pull/24))
-
-## Agenda for February 10
-
-* Intro, initial questions
-* Review of roadmap
-* Review of GitHub project/issue workflow
-* Review of issues
-* Questions?
